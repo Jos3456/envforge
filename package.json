@@ -1,0 +1,32 @@
+{
+  "name": "envforge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup src/cli/index.ts --format cjs --out-dir dist --clean",
+    "dev": "tsup src/cli/index.ts --format cjs --out-dir dist --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "inquirer": "^12.5.2",
+    "chalk": "^5.4.1",
+    "ora": "^8.2.0",
+    "fs-extra": "^11.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22.14.0",
+    "@types/fs-extra": "^11.0.4",
+    "tsup": "^8.4.0"
+  },
+  "bin": {
+    "envforge": "./dist/index.js"
+  }
+}

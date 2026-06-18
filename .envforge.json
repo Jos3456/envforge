@@ -1,0 +1,25 @@
+{
+  "providers": [
+    {
+      "name": "my-api",
+      "displayName": "My Custom API",
+      "category": "other",
+      "variables": [
+        {
+          "key": "MY_API_KEY",
+          "description": "API key for My Service",
+          "required": true,
+          "secret": true,
+          "example": "mk-xxxxxxxxxxxx"
+        },
+        {
+          "key": "MY_API_URL",
+          "description": "Base URL of My Service",
+          "required": true,
+          "secret": false,
+          "example": "https://api.myservice.com"
+        }
+      ]
+    }
+  ]
+}
